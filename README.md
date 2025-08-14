@@ -1,16 +1,25 @@
-# pet_marketplace
+# 🐾 Pet Marketplace App (UI Design)
 
-A new Flutter project.
+A Flutter-based **UI design** for a Pet Marketplace application where users can browse and find their perfect pet.  
+This project focuses purely on **frontend design** and **user interface**, without backend integration.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Screenshots
 
-A few resources to get you started if this is your first Flutter project:
+| Welcome Screen | Home Screen | Details Screen |
+|----------------|-------------|----------------|
+| <img src="screenshots/welcome.png" width="250"/> | <img src="screenshots/home.png" width="250"/> | <img src="screenshots/details.png" width="250"/> |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎯 Features (UI Only)
+
+- Modern, clean, and responsive UI.
+- **Welcome Screen** with onboarding design.
+- **Home Page** showing pets listing.
+- **Pet Details Page** with detailed information card.
+- Fully responsive layout using [`flutter_screenutil`](https://pub.dev/packages/flutter_screenutil).
+
+---
+
